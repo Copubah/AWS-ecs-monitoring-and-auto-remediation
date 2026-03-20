@@ -1,0 +1,10 @@
+aws_region        = "us-east-1"
+project_name      = "self-healing-ecs"
+environment       = "prod"
+ecs_cluster_name  = "my-cluster"
+ecs_service_name  = "my-service"
+slack_webhook_url = "https://hooks.slack.com/services/XXX/YYY/ZZZ"
+
+desired_task_count       = 2
+alarm_evaluation_periods = 2
+alarm_period_seconds     = 60

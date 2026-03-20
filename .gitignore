@@ -1,0 +1,21 @@
+# Terraform state and secrets
+*.tfvars
+*.tfvars.json
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Lambda build artifacts
+modules/lambda/function/*.zip
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
